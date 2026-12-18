@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FBF3E6">
+<title>세뱃돈 주세요!</title>
+<link rel="preload" href="title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="conn" class="conn hidden">연결 중…</div>
+<main id="app"><div class="center muted">불러오는 중…</div></main>
+<div id="toast" class="toast hidden" role="alert"></div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="anim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
